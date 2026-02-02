@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "3668841312",
+    "project_id": "trifusion-1234",
+    "storage_bucket": "trifusion-1234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3668841312:android:fa5d3f2869f50c3ba30405",
+        "android_client_info": {
+          "package_name": "com.example.trifusion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "3668841312-u3743k7dk2j31pom3kehmb58v0ko0teg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKJrnXQsfQG2s9vIZuvZYJjYEZAXMxA8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "3668841312-u3743k7dk2j31pom3kehmb58v0ko0teg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3668841312:android:628e5804aaee6246a30405",
+        "android_client_info": {
+          "package_name": "com.trifusion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "3668841312-7hl4lkvajm3mtj6udan8dc9gr1aqfn13.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.trifusion",
+            "certificate_hash": "67faf9ef815da36358ac9827dc1a6260e4aedd32"
+          }
+        },
+        {
+          "client_id": "3668841312-u3743k7dk2j31pom3kehmb58v0ko0teg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKJrnXQsfQG2s9vIZuvZYJjYEZAXMxA8U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "3668841312-u3743k7dk2j31pom3kehmb58v0ko0teg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
